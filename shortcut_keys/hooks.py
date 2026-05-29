@@ -26,7 +26,7 @@ app_license = "mit"
 
 # include js, css files in header of desk.html
 # app_include_css = "/assets/shortcut_keys/css/shortcut_keys.css"
-# app_include_js = "/assets/shortcut_keys/js/shortcut_keys.js"
+app_include_js = ["/assets/shortcut_keys/js/custom.js"]
 
 # include js, css files in header of web template
 # web_include_css = "/assets/shortcut_keys/css/shortcut_keys.css"
